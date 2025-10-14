@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>João Cabral de Melo Neto - Biografia</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="bg-stone-50 text-stone-900">
+    <nav class="fixed top-0 w-full bg-white/95 backdrop-blur-sm shadow-sm z-50">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-16">
+          <div class="text-xl font-bold text-stone-900">
+            João Cabral de Melo Neto
+          </div>
+          <div class="hidden md:flex space-x-8">
+            <a
+              href="#inicio"
+              class="nav-link text-stone-600 hover:text-amber-600 transition-colors"
+              >Início</a
+            >
+            <a
+              href="#biografia"
+              class="nav-link text-stone-600 hover:text-amber-600 transition-colors"
+              >Biografia</a
+            >
+            <a
+              href="#modernismo"
+              class="nav-link text-stone-600 hover:text-amber-600 transition-colors"
+              >Modernismo</a
+            >
+            <a
+              href="#obras"
+              class="nav-link text-stone-600 hover:text-amber-600 transition-colors"
+              >Obras</a
+            >
+            <a
+              href="#legado"
+              class="nav-link text-stone-600 hover:text-amber-600 transition-colors"
+              >Legado</a
+            >
+          </div>
+          <button id="mobile-menu-btn" class="md:hidden text-stone-600">
+            <svg
+              class="w-6 h-6"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"
+              ></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+        <div class="px-4 py-3 space-y-3">
+          <a href="#inicio" class="block text-stone-600 hover:text-amber-600"
+            >Início</a
+          >
+          <a href="#biografia" class="block text-stone-600 hover:text-amber-600"
+            >Biografia</a
+          >
+          <a
+            href="#modernismo"
+            class="block text-stone-600 hover:text-amber-600"
+            >Modernismo</a
+          >
+          <a href="#obras" class="block text-stone-600 hover:text-amber-600"
+            >Obras</a
+          >
+          <a href="#legado" class="block text-stone-600 hover:text-amber-600"
+            >Legado</a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <section
+      id="inicio"
+      class="hero-pattern min-h-screen flex items-center justify-center text-white pt-16"
+    >
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h1
+          class="text-5xl sm:text-6xl lg:text-7xl font-bold mb-6 leading-tight"
+        >
+          João Cabral<br />de Melo Neto
+        </h1>
+        <p class="text-xl sm:text-2xl text-stone-300 mb-4">1920 - 1999</p>
+        <p class="text-lg sm:text-xl text-stone-400 max-w-2xl mx-auto mb-8">
+          O poeta-engenheiro que revolucionou a poesia brasileira com sua
+          linguagem precisa, objetiva e socialmente engajada
+        </p>
+        <a
+          href="#biografia"
+          class="inline-block bg-amber-600 hover:bg-amber-700 text-white font-semibold px-8 py-3 rounded-lg transition-colors"
+        >
+          Conheça sua história
+        </a>
+      </div>
+    </section>
+
+    <section class="py-20 bg-stone-50">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-white p-8 rounded-lg shadow-lg fade-in">
+          <div class="flex flex-col md:flex-row gap-8 items-center">
+            <div class="w-full md:w-1/2">
+              <div class="aspect-[3/4] bg-stone-200 rounded-lg overflow-hidden">
+                <img
+                  src="./assets/Joao_Cabral_de_Melo_Neto.webp"
+                  alt="João Cabral de Melo Neto"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+            </div>
+            <div class="w-full md:w-1/2">
+              <h3 class="text-3xl font-bold mb-4 text-stone-900">O Poeta</h3>
+              <p class="text-lg leading-relaxed text-stone-700 mb-4">
+                João Cabral de Melo Neto dedicou sua vida à construção de uma
+                poesia rigorosa, precisa e socialmente engajada.
+              </p>
+              <p class="leading-relaxed text-stone-600">
+                Sua trajetória como diplomata levou-o por diversos países, mas
+                seu olhar permaneceu voltado para o Nordeste brasileiro, suas
+                paisagens áridas e sua gente resiliente.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="biografia" class="py-20 bg-white">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-4xl sm:text-5xl font-bold mb-12 text-center fade-in">
+          Biografia e Contexto Histórico
+        </h2>
+
+        <div class="space-y-8 fade-in">
+          <div class="bg-stone-50 p-6 rounded-lg border-l-4 border-amber-600">
+            <p class="text-lg leading-relaxed">
+              João Cabral de Melo Neto nasceu em
+              <strong>Recife, Pernambuco</strong>, em
+              <strong>9 de janeiro de 1920</strong>, no seio de uma família
+              pertencente à elite açucareira pernambucana. Filho de Luís Antônio
+              Cabral de Melo e Carmen Carneiro Leão Cabral de Melo, tinha
+              parentesco significativo com importantes figuras da cultura
+              brasileira: era primo do poeta <strong>Manuel Bandeira</strong> e
+              do sociólogo <strong>Gilberto Freyre</strong>, além de irmão do
+              historiador Evaldo Cabral de Mello.
+            </p>
+          </div>
+
+          <div class="grid md:grid-cols-2 gap-8">
+            <div>
+              <h3 class="text-2xl font-bold mb-4 text-amber-700">
+                Infância e Formação
+              </h3>
+              <p class="leading-relaxed text-stone-700">
+                Sua infância transcorreu entre os engenhos familiares nas
+                cidades de São Lourenço da Mata e Moreno, experiência que
+                marcaria profundamente sua poesia posterior. Aos dez anos,
+                ingressou no Colégio de Ponte d'Uchoa, dos Irmãos Maristas, no
+                Recife, onde permaneceu até concluir o secundário. Em 1938,
+                frequentou o Café Lafayette, importante ponto de encontro de
+                intelectuais recifenses.
+              </p>
+            </div>
+            <div>
+              <h3 class="text-2xl font-bold mb-4 text-amber-700">
+                Carreira Diplomática
+              </h3>
+              <p class="leading-relaxed text-stone-700">
+                Em 1942, publicou seu primeiro livro, "Pedra do Sono",
+                mudando-se definitivamente para o Rio de Janeiro no mesmo ano.
+                Em 1945, ingressou na carreira diplomática através de concurso
+                público, iniciando uma longa peregrinação por diversos países,
+                incluindo Barcelona, Londres, Sevilha, Marselha, Genebra, Berna,
+                Assunção e Dacar.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="modernismo" class="py-20 bg-stone-100">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-4xl sm:text-5xl font-bold mb-12 text-center fade-in">
+          Relação com o Modernismo
+        </h2>
+
+        <div class="space-y-8 fade-in">
+          <div class="bg-white p-8 rounded-lg shadow-sm">
+            <div class="flex items-start mb-4">
+              <span class="quote-mark">"</span>
+            </div>
+            <p class="text-xl leading-relaxed italic text-stone-700 mb-4 pl-8">
+              As possibilidades abertas pelo movimento estavam longe de ser
+              esgotadas
+            </p>
+            <p class="text-right text-stone-500 font-semibold">
+              — João Cabral de Melo Neto
+            </p>
+          </div>
+
+          <div class="prose prose-lg max-w-none">
+            <p class="leading-relaxed text-stone-700 mb-6">
+              João Cabral de Melo Neto pertenceu à
+              <strong>terceira geração modernista brasileira</strong>, conhecida
+              como <strong>Geração de 45</strong>. Esta geração surgiu após o
+              fim da Segunda Guerra Mundial e se caracterizou por uma atitude
+              mais formal em relação às conquistas dos modernistas de 1922.
+            </p>
+
+            <div class="bg-amber-50 p-6 rounded-lg border border-amber-200">
+              <h3 class="text-2xl font-bold mb-4 text-amber-800">
+                Posicionamento Crítico
+              </h3>
+              <p class="leading-relaxed text-stone-700">
+                Embora não tenha participado diretamente da Semana de Arte
+                Moderna de 1922 — nasceu dois anos antes do evento —, João
+                Cabral foi profundamente influenciado pelo movimento modernista.
+                Em artigos publicados no início dos anos 1950, posicionou-se
+                criticamente sobre parte da Geração de 45, que se opunha ao
+                modernismo. Defendia que sua geração deveria dar continuidade às
+                inovações estéticas iniciadas em 1922, não rejeitá-las.
+              </p>
+            </div>
+
+            <p class="leading-relaxed text-stone-700 mt-6">
+              A despeito da originalidade de sua poesia, para João Cabral, o
+              modernismo constituiu-se numa espécie de cordão umbilical. Sua
+              obra esteve bastante vinculada às poéticas de
+              <strong>Carlos Drummond de Andrade</strong> e
+              <strong>Murilo Mendes</strong>, e apesar de criticar alguns
+              aspectos de Mário de Andrade, sua concepção do "trabalho de arte"
+              ecoava ensaios do autor de "Macunaíma".
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="obras" class="py-20 bg-white">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-4xl sm:text-5xl font-bold mb-12 text-center fade-in">
+          Principais Obras
+        </h2>
+
+        <div class="mb-12 fade-in">
+          <div class="bg-stone-900 text-white p-8 rounded-lg">
+            <h3 class="text-3xl font-bold mb-4">O Poeta-Engenheiro</h3>
+            <p class="text-lg leading-relaxed text-stone-300">
+              João Cabral ficou conhecido como o "poeta-engenheiro" devido ao
+              seu método rigorosamente racional de composição. Opunha-se ao
+              lirismo tradicional e à expressão desabrida das emoções,
+              defendendo uma poesia cerebral, objetiva e matematicamente
+              precisa.
+            </p>
+          </div>
+        </div>
+
+        <div class="space-y-12 fade-in">
+          Período Inicial
+          <div>
+            <h3 class="text-3xl font-bold mb-6 text-amber-700">
+              Período Inicial (1942-1947)
+            </h3>
+            <div class="grid md:grid-cols-3 gap-6">
+              <div
+                class="bg-stone-50 p-6 rounded-lg border-t-4 border-amber-600 hover:shadow-lg transition-shadow"
+              >
+                <h4 class="text-xl font-bold mb-2">Pedra do Sono</h4>
+                <p class="text-amber-600 font-semibold mb-3">1942</p>
+                <p class="text-stone-700 leading-relaxed">
+                  Primeira obra, ainda com influências surrealistas
+                </p>
+              </div>
+              <div
+                class="bg-stone-50 p-6 rounded-lg border-t-4 border-amber-600 hover:shadow-lg transition-shadow"
+              >
+                <h4 class="text-xl font-bold mb-2">O Engenheiro</h4>
+                <p class="text-amber-600 font-semibold mb-3">1945</p>
+                <p class="text-stone-700 leading-relaxed">
+                  Marco da fase construtivista
+                </p>
+              </div>
+              <div
+                class="bg-stone-50 p-6 rounded-lg border-t-4 border-amber-600 hover:shadow-lg transition-shadow"
+              >
+                <h4 class="text-xl font-bold mb-2">Psicologia da Composição</h4>
+                <p class="text-amber-600 font-semibold mb-3">1947</p>
+                <p class="text-stone-700 leading-relaxed">
+                  Reflexão sobre o processo criativo
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="text-3xl font-bold mb-6 text-amber-700">
+              Fase de Maturidade (1950-1966)
+            </h3>
+            <div class="grid md:grid-cols-3 gap-6">
+              <div
+                class="bg-amber-50 p-6 rounded-lg border-t-4 border-stone-900 hover:shadow-lg transition-shadow"
+              >
+                <h4 class="text-xl font-bold mb-2">O Cão sem Plumas</h4>
+                <p class="text-amber-600 font-semibold mb-3">1950</p>
+                <p class="text-stone-700 leading-relaxed">
+                  Poema sobre o Rio Capibaribe e a condição social de sua
+                  população ribeirinha
+                </p>
+              </div>
+              <div
+                class="bg-amber-50 p-6 rounded-lg border-t-4 border-stone-900 hover:shadow-lg transition-shadow"
+              >
+                <h4 class="text-xl font-bold mb-2">Morte e Vida Severina</h4>
+                <p class="text-amber-600 font-semibold mb-3">1955</p>
+                <p class="text-stone-700 leading-relaxed">
+                  Sua obra mais famosa, auto de natal pernambucano sobre um
+                  retirante nordestino
+                </p>
+              </div>
+              <div
+                class="bg-amber-50 p-6 rounded-lg border-t-4 border-stone-900 hover:shadow-lg transition-shadow"
+              >
+                <h4 class="text-xl font-bold mb-2">A Educação pela Pedra</h4>
+                <p class="text-amber-600 font-semibold mb-3">1966</p>
+                <p class="text-stone-700 leading-relaxed">
+                  Uma das obras mais importantes, explorando a "pedagogia das
+                  coisas"
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-stone-100 p-8 rounded-lg">
+            <h3 class="text-3xl font-bold mb-6 text-center">
+              Características da Poética Cabralina
+            </h3>
+            <div class="grid md:grid-cols-2 gap-6">
+              <div class="flex items-start space-x-3">
+                <div
+                  class="flex-shrink-0 w-8 h-8 bg-amber-600 rounded-full flex items-center justify-center text-white font-bold"
+                >
+                  1
+                </div>
+                <div>
+                  <h4 class="font-bold mb-1">Rigor estético</h4>
+                  <p class="text-stone-700">
+                    Construída através do trabalho intelectual, não da
+                    inspiração
+                  </p>
+                </div>
+              </div>
+              <div class="flex items-start space-x-3">
+                <div
+                  class="flex-shrink-0 w-8 h-8 bg-amber-600 rounded-full flex items-center justify-center text-white font-bold"
+                >
+                  2
+                </div>
+                <div>
+                  <h4 class="font-bold mb-1">Linguagem despojada</h4>
+                  <p class="text-stone-700">
+                    Vocabulário concreto, substantivos precisos
+                  </p>
+                </div>
+              </div>
+              <div class="flex items-start space-x-3">
+                <div
+                  class="flex-shrink-0 w-8 h-8 bg-amber-600 rounded-full flex items-center justify-center text-white font-bold"
+                >
+                  3
+                </div>
+                <div>
+                  <h4 class="font-bold mb-1">Rimas toantes</h4>
+                  <p class="text-stone-700">
+                    Sonoridade pensada para não desafiar o ouvido
+                  </p>
+                </div>
+              </div>
+              <div class="flex items-start space-x-3">
+                <div
+                  class="flex-shrink-0 w-8 h-8 bg-amber-600 rounded-full flex items-center justify-center text-white font-bold"
+                >
+                  4
+                </div>
+                <div>
+                  <h4 class="font-bold mb-1">Temática social</h4>
+                  <p class="text-stone-700">
+                    A miséria nordestina, os retirantes, a exploração do
+                    trabalho
+                  </p>
+                </div>
+              </div>
+              <div class="flex items-start space-x-3">
+                <div
+                  class="flex-shrink-0 w-8 h-8 bg-amber-600 rounded-full flex items-center justify-center text-white font-bold"
+                >
+                  5
+                </div>
+                <div>
+                  <h4 class="font-bold mb-1">Metalinguagem</h4>
+                  <p class="text-stone-700">
+                    Reflexões sobre o próprio fazer poético
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="legado" class="py-20 bg-stone-100">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-4xl sm:text-5xl font-bold mb-12 text-center fade-in">
+          Legado e Perspectivas Atuais
+        </h2>
+
+        <div class="space-y-8 fade-in">
+          <div class="bg-white p-8 rounded-lg shadow-sm">
+            <p class="text-xl leading-relaxed text-stone-700 italic">
+              João Cabral de Melo Neto tornou-se "uma espécie de influência
+              insuperável. Um ponto de convergência e de chegada da produção do
+              século 20, tanto inédita quanto desafiadora".
+            </p>
+            <p class="text-right text-stone-500 font-semibold mt-4">
+              — Thaís Toshimitsu, crítica literária
+            </p>
+          </div>
+
+          <div class="grid md:grid-cols-2 gap-8">
+            <div class="bg-amber-50 p-6 rounded-lg">
+              <h3 class="text-2xl font-bold mb-4 text-amber-800">
+                Legado Formal
+              </h3>
+              <p class="leading-relaxed text-stone-700">
+                Criou uma "dicção poética" singular que influencia poetas
+                posteriores. Como observa o crítico Marcos Siscar: "Talvez mais
+                do que outros, Cabral inventou uma espécie de 'dicção' poética,
+                deslocando a ênfase modernista no verso livre".
+              </p>
+            </div>
+            <div class="bg-amber-50 p-6 rounded-lg">
+              <h3 class="text-2xl font-bold mb-4 text-amber-800">
+                Objetividade como Método
+              </h3>
+              <p class="leading-relaxed text-stone-700">
+                Tornou menos estranha a ideia de uma poesia objetiva e
+                construtiva. Segundo Fábio de Oliveira: "Escrever poesia em
+                termos da objetividade causa bem menos estranhamento hoje do que
+                quando João Cabral começou".
+              </p>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="text-3xl font-bold mb-6 text-center">
+              Recepção Internacional
+            </h3>
+            <div class="space-y-4">
+              <div class="bg-white p-6 rounded-lg border-l-4 border-amber-600">
+                <h4 class="font-bold text-lg mb-2">Portugal</h4>
+                <p class="text-stone-700 leading-relaxed">
+                  Forte influência na poesia moderna portuguesa, com impacto
+                  particular na obra de Sophia Mello Breyner Andresen. A
+                  recepção crítica em Portugal é sistemática desde os anos 1960.
+                </p>
+              </div>
+              <div class="bg-white p-6 rounded-lg border-l-4 border-amber-600">
+                <h4 class="font-bold text-lg mb-2">Traduções</h4>
+                <p class="text-stone-700 leading-relaxed">
+                  Sua obra foi traduzida para alemão, espanhol, inglês,
+                  italiano, francês e holandês.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-stone-900 text-white p-8 rounded-lg">
+            <h3 class="text-3xl font-bold mb-4">
+              Presença Cultural Contemporânea
+            </h3>
+            <p class="leading-relaxed text-stone-300 mb-4">
+              Sua obra continua viva através de encenações teatrais de "Morte e
+              Vida Severina" com música de Chico Buarque, murais urbanos (como o
+              projeto Modernismo 22+100 em São Paulo), e sua adoção como
+              referência pelo Movimento dos Trabalhadores Rurais Sem Terra.
+            </p>
+            <p class="leading-relaxed text-stone-300">
+              O centenário de nascimento do poeta, celebrado em 2020, trouxe uma
+              renovação do interesse crítico e acadêmico, consolidando João
+              Cabral como figura central não apenas do modernismo brasileiro,
+              mas da literatura nacional como um todo.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="fontes" class="py-20 bg-white">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-4xl sm:text-5xl font-bold mb-12 text-center fade-in">
+          Fontes e Referências
+        </h2>
+
+        <div class="space-y-6 fade-in">
+          <div class="bg-stone-50 p-6 rounded-lg border-l-4 border-amber-600">
+            <p class="text-stone-700 leading-relaxed">
+              Esta biografia foi elaborada com base em fontes acadêmicas e
+              críticas especializadas sobre a obra e vida de João Cabral de Melo
+              Neto.
+            </p>
+          </div>
+
+          <div
+            class="bg-white border-2 border-dashed border-stone-300 rounded-lg p-8"
+          >
+            <ul class="space-y-3 text-stone-600">
+              <li class="flex items-start">
+                <span class="text-amber-600 mr-2">•</span
+                ><a
+                  href="https://www.todamateria.com.br/joao-cabral-de-melo-neto/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="underline hover:text-amber-600"
+                  >https://www.todamateria.com.br/joao-cabral-de-melo-neto/</a
+                >
+              </li>
+              <li class="flex items-start">
+                <span class="text-amber-600 mr-2">•</span
+                ><a
+                  href="https://www.ebiografia.com/joao_cabral_de_melo_neto/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="underline hover:text-amber-600"
+                  >https://www.ebiografia.com/joao_cabral_de_melo_neto/</a
+                >
+              </li>
+              <li class="flex items-start">
+                <span class="text-amber-600 mr-2">•</span
+                ><a
+                  href="https://pt.wikipedia.org/wiki/Jo%C3%A3o_Cabral_de_Melo_Neto"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="underline hover:text-amber-600"
+                  >https://pt.wikipedia.org/wiki/Jo%C3%A3o_Cabral_de_Melo_Neto</a
+                >
+              </li>
+              <li class="flex items-start">
+                <span class="text-amber-600 mr-2">•</span
+                ><a
+                  href="https://www.academia.org.br/academicos/joao-cabral-de-melo-neto/biografia"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="underline hover:text-amber-600"
+                  >https://www.academia.org.br/academicos/joao-cabral-de-melo-neto/biografia</a
+                >
+              </li>
+              <li class="flex items-start">
+                <span class="text-amber-600 mr-2">•</span
+                ><a
+                  href="https://www.culturagenial.com/joao-cabral-de-melo-neto-melhores-poemas/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="underline hover:text-amber-600"
+                  >https://www.culturagenial.com/joao-cabral-de-melo-neto-melhores-poemas/</a
+                >
+              </li>
+              <li class="flex items-start">
+                <span class="text-amber-600 mr-2">•</span
+                ><a
+                  href="https://jornal.usp.br/cultura/biografia-entrelaca-vida-e-obra-de-joao-cabral-de-melo-neto/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="underline hover:text-amber-600"
+                  >https://jornal.usp.br/cultura/biografia-entrelaca-vida-e-obra-de-joao-cabral-de-melo-neto/</a
+                >
+              </li>
+              <li class="flex items-start">
+                <span class="text-amber-600 mr-2">•</span
+                ><a
+                  href="https://brasilescola.uol.com.br/literatura/a-literatura-contemporaneageracao-45.htm"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="underline hover:text-amber-600"
+                  >https://brasilescola.uol.com.br/literatura/a-literatura-contemporaneageracao-45.htm</a
+                >
+              </li>
+              <li class="flex items-start">
+                <span class="text-amber-600 mr-2">•</span
+                ><a
+                  href="https://www.todamateria.com.br/terceira-geracao-modernista/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="underline hover:text-amber-600"
+                  >https://www.todamateria.com.br/terceira-geracao-modernista/</a
+                >
+              </li>
+              <li class="flex items-start">
+                <span class="text-amber-600 mr-2">•</span
+                ><a
+                  href="https://www.scielo.br/j/ea/a/nQ83GDFcKyd6P794BwDQhtx/abstract/?lang=pt"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="underline hover:text-amber-600"
+                  >https://www.scielo.br/j/ea/a/nQ83GDFcKyd6P794BwDQhtx/abstract/?lang=pt</a
+                >
+              </li>
+              <li class="flex items-start">
+                <span class="text-amber-600 mr-2">•</span
+                ><a
+                  href="https://revistas.usp.br/eav/article/view/194928/180044"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="underline hover:text-amber-600"
+                  >https://revistas.usp.br/eav/article/view/194928/180044</a
+                >
+              </li>
+              <li class="flex items-start">
+                <span class="text-amber-600 mr-2">•</span
+                ><a
+                  href="https://revistas.ufrj.br/index.php/tm/article/view/25167/17051"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="underline hover:text-amber-600"
+                  >https://revistas.ufrj.br/index.php/tm/article/view/25167/17051</a
+                >
+              </li>
+              <li class="flex items-start">
+                <span class="text-amber-600 mr-2">•</span
+                ><a
+                  href="https://literaturaemidia.ufv.br/wp-content/uploads/2020/08/Relat%C3%B3rio-Jo%C3%A3o-Cabral-no-Di%C3%A1rio-de-Pernambuco.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="underline hover:text-amber-600"
+                  >https://literaturaemidia.ufv.br/wp-content/uploads/2020/08/Relat%C3%B3rio-Jo%C3%A3o-Cabral-no-Di%C3%A1rio-de-Pernambuco.pdf</a
+                >
+              </li>
+              <li class="flex items-start">
+                <span class="text-amber-600 mr-2">•</span
+                ><a
+                  href="https://brasilescola.uol.com.br/literatura/joao-cabral-melo-neto-sua-engenhosidade-poetica.htm"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="underline hover:text-amber-600"
+                  >https://brasilescola.uol.com.br/literatura/joao-cabral-melo-neto-sua-engenhosidade-poetica.htm</a
+                >
+              </li>
+              <li class="flex items-start">
+                <span class="text-amber-600 mr-2">•</span
+                ><a
+                  href="https://revistapesquisa.fapesp.br/a-conquista-do-particular-e-do-concreto/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="underline hover:text-amber-600"
+                  >https://revistapesquisa.fapesp.br/a-conquista-do-particular-e-do-concreto/</a
+                >
+              </li>
+              <li class="flex items-start">
+                <span class="text-amber-600 mr-2">•</span
+                ><a
+                  href="https://guiadoestudante.abril.com.br/estudo/os-melhores-poemas-de-joao-cabral-de-melo-neto-analise-da-obra-de-joao-cabral-de-melo-neto/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="underline hover:text-amber-600"
+                  >https://guiadoestudante.abril.com.br/estudo/os-melhores-poemas-de-joao-cabral-de-melo-neto-analise-da-obra-de-joao-cabral-de-melo-neto/</a
+                >
+              </li>
+              <li class="flex items-start">
+                <span class="text-amber-600 mr-2">•</span
+                ><a
+                  href="https://novabrasilfm.com.br/arte-e-cultura/joao-cabral-de-melo-neto-3-principais-poemas-com-analise-e-audiolivro"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="underline hover:text-amber-600"
+                  >https://novabrasilfm.com.br/arte-e-cultura/joao-cabral-de-melo-neto-3-principais-poemas-com-analise-e-audiolivro</a
+                >
+              </li>
+              <li class="flex items-start">
+                <span class="text-amber-600 mr-2">•</span
+                ><a
+                  href="https://pt.scribd.com/document/627362957/morte-e-vida-severina"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="underline hover:text-amber-600"
+                  >https://pt.scribd.com/document/627362957/morte-e-vida-severina</a
+                >
+              </li>
+              <li class="flex items-start">
+                <span class="text-amber-600 mr-2">•</span
+                ><a
+                  href="https://ufmg.br/comunicacao/noticias/lirica-de-joao-cabral-de-melo-neto-e-objeto-de-estudo-de-tese-de-doutorado"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="underline hover:text-amber-600"
+                  >https://ufmg.br/comunicacao/noticias/lirica-de-joao-cabral-de-melo-neto-e-objeto-de-estudo-de-tese-de-doutorado</a
+                >
+              </li>
+              <li class="flex items-start">
+                <span class="text-amber-600 mr-2">•</span
+                ><a
+                  href="https://revistas.ufrj.br/index.php/tm/article/view/25167"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="underline hover:text-amber-600"
+                  >https://revistas.ufrj.br/index.php/tm/article/view/25167</a
+                >
+              </li>
+              <li class="flex items-start">
+                <span class="text-amber-600 mr-2">•</span
+                ><a
+                  href="https://www.ihuonline.unisinos.br/artigo/6738-cabral-tornou-se-influencia-insuperavel"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="underline hover:text-amber-600"
+                  >https://www.ihuonline.unisinos.br/artigo/6738-cabral-tornou-se-influencia-insuperavel</a
+                >
+              </li>
+              <li class="flex items-start">
+                <span class="text-amber-600 mr-2">•</span
+                ><a
+                  href="https://dialnet.unirioja.es/descarga/articulo/6322937.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="underline hover:text-amber-600"
+                  >https://dialnet.unirioja.es/descarga/articulo/6322937.pdf</a
+                >
+              </li>
+              <li class="flex items-start">
+                <span class="text-amber-600 mr-2">•</span
+                ><a
+                  href="https://revistas.ufg.br/sig/article/view/34000"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="underline hover:text-amber-600"
+                  >https://revistas.ufg.br/sig/article/view/34000</a
+                >
+              </li>
+              <li class="flex items-start">
+                <span class="text-amber-600 mr-2">•</span
+                ><a
+                  href="https://revistas.usp.br/teresa/article/download/190474/197023/641258"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="underline hover:text-amber-600"
+                  >https://revistas.usp.br/teresa/article/download/190474/197023/641258</a
+                >
+              </li>
+              <li class="flex items-start">
+                <span class="text-amber-600 mr-2">•</span
+                ><a
+                  href="https://ler.letras.up.pt/uploads/ficheiros/17356.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="underline hover:text-amber-600"
+                  >https://ler.letras.up.pt/uploads/ficheiros/17356.pdf</a
+                >
+              </li>
+              <li class="flex items-start">
+                <span class="text-amber-600 mr-2">•</span
+                ><a
+                  href="https://aborda.com.br/projetos/joao-cabral-de-melo-neto/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="underline hover:text-amber-600"
+                  >https://aborda.com.br/projetos/joao-cabral-de-melo-neto/</a
+                >
+              </li>
+              <li class="flex items-start">
+                <span class="text-amber-600 mr-2">•</span
+                ><a
+                  href="https://mst.org.br/download/livro-morte-e-vida-severina/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="underline hover:text-amber-600"
+                  >https://mst.org.br/download/livro-morte-e-vida-severina/</a
+                >
+              </li>
+              <li class="flex items-start">
+                <span class="text-amber-600 mr-2">•</span
+                ><a
+                  href="https://arteref.com/movimentos/modernismo-no-brasil-um-divisor-de-aguas-na-historia-da-arte/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="underline hover:text-amber-600"
+                  >https://arteref.com/movimentos/modernismo-no-brasil-um-divisor-de-aguas-na-historia-da-arte/</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="bg-stone-900 text-white py-12">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h3 class="text-3xl font-bold mb-4">João Cabral de Melo Neto</h3>
+        <p class="text-stone-400 mb-6">1920 - 1999</p>
+        <p class="text-stone-400 max-w-2xl mx-auto mb-8">
+          Um dos maiores poetas brasileiros do século XX, cuja obra continua a
+          inspirar e desafiar leitores e escritores em todo o mundo.
+        </p>
+        <div class="border-t border-stone-700 pt-8 mt-8">
+          <p class="text-stone-500 mb-2">
+            Site desenvolvido por Gustavo Mueller
+          </p>
+          <a
+            href="https://github.com/senacterceiro/gustavoM"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 text-amber-500 hover:text-amber-400 transition-colors"
+          >
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+              <path
+                fill-rule="evenodd"
+                d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
+                clip-rule="evenodd"
+              />
+            </svg>
+            Ver repositório no GitHub
+          </a>
+        </div>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
